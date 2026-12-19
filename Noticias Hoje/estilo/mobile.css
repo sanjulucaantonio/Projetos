@@ -35,13 +35,14 @@ header{
     width: 100%;
     max-width: 120px;
 }
-
+.material-icons{
+    font-size: 32px;
+}
 #btn-abrir,#btn-fechar{
     border: none;
     background: none;
     color: white;
     font-weight: bold;
-    font-size: 16px;
     cursor: pointer;
 }
 
@@ -69,7 +70,7 @@ header{
 #menu ul{
     list-style: none;
     margin: 20px 20px;
-    padding: 10px 10px;
+    padding: 15px 10px;
 }
 
 #menu li{

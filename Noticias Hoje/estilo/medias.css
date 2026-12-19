@@ -1,0 +1,393 @@
+
+
+@media (min-width:601px) and (max-width:749px){
+     #btn-abrir,#btn-fechar{
+        display: none;
+    }
+    .logo img{
+        max-width: 150px;
+    }
+    #menu{
+        position: static;
+        width: 100%;
+        height: auto;
+        transform: none;
+        transition: none;
+        padding: 0;
+        
+    }
+
+    #menu ul{
+        display: flex;
+        justify-content: center;
+        margin:0;
+    }
+
+    #menu li{
+        margin: 10px 15px;  
+    }
+    #menu a{
+        font-size: 15px;
+    }
+    .conteudo_principal{
+        margin-top: 0;
+    }
+
+    .conteudo{
+        width: 550px;
+        padding: 28px 20px;
+    }
+
+    .conteudo h1{
+        font-size: 26px;
+    }
+    .conteudo p,.noticias p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .categorias h2,.noticias h2{
+        font-size: 24px;
+    }
+
+    .listas-categorias{
+        width: 450px;
+        
+    }
+   .noticia{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    gap: 5px;
+   }
+   .noticia h3{
+    font-size: 14px;
+
+   }
+   .noticia p{
+    display: none;
+   }
+   .noticia img{
+    width: 200px;
+    
+   }
+
+   .noticia a{
+    margin: auto;
+    background-color: #1b59be;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+   }
+
+   .footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+   }
+
+   .direitos{
+    margin-top: 20px;
+   }
+}
+
+
+@media (min-width:750px)  and (max-width:999px){
+    #btn-abrir,#btn-fechar{
+        display: none;
+    }
+    .logo img{
+        max-width: 150px;
+    }
+    #menu{
+        position: static;
+        width: 100%;
+        height: auto;
+        transform: none;
+        transition: none;
+        padding: 0;
+        
+    }
+
+    #menu ul{
+        display: flex;
+        justify-content: center;
+        margin:0;
+    }
+
+    #menu li{
+        margin: 10px 15px;  
+    }
+    #menu a{
+        font-size: 15px;
+    }
+    .conteudo_principal{
+        margin-top: 0;
+    }
+
+    .conteudo{
+        width: 550px;
+        padding: 28px 20px;
+    }
+
+    .conteudo h1{
+        font-size: 26px;
+    }
+    .conteudo p,.noticias p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .categorias h2,.noticias h2{
+        font-size: 24px;
+    }
+
+    .listas-categorias{
+        width: 450px;
+        
+    }
+   .noticia{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    gap: 5px;
+   }
+   .noticia h3{
+    font-size: 14px;
+
+   }
+   .noticia p{
+    display: none;
+   }
+   .noticia img{
+    width: 200px;
+    
+   }
+
+   .noticia a{
+    margin: auto;
+    background-color: #1b59be;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+   }
+
+   .footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+   }
+
+   .direitos{
+    margin-top: 20px;
+   }
+}
+@media (min-width:1000px) and (max-width:1025px){
+  #btn-abrir,#btn-fechar{
+        display: none;
+    }
+    .fundo_header{
+        padding: 28px 24px;
+    }
+    .logo img{
+        max-width: 250px;
+    }
+    #menu{
+        position: static;
+        width: 100%;
+        height: auto;
+        transform: none;
+        transition: none;
+        padding: 0;
+        
+    }
+
+    #menu ul{
+        display: flex;
+        justify-content: center;
+        margin:0;
+    }
+
+    #menu li{
+        margin: 15px 15px;  
+    }
+    #menu a{
+        font-size: 16px;
+    }
+
+    #menu a:hover{
+        transform: translateY(-5px);
+        color: black;
+    }
+    .conteudo_principal{
+        margin-top: 0;
+    }
+
+    .conteudo{
+        width: 850px;
+        padding: 30px 24px;
+    }
+
+    .conteudo h1{
+        font-size: 32px;
+    }
+    .conteudo p,.noticias p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .conteudo a{
+        font-size: 15px;
+    }
+
+    .categorias h2,.noticias h2{
+        font-size: 28px;
+    }
+
+    .listas-categorias{
+        width: 350px;
+        
+    }
+
+    .listas-categorias a:hover{
+         background-color: #081f42;
+    }
+   
+  .noticias_atuais{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .noticia{
+    margin: 5px;
+  }
+
+
+   .noticia a{
+    margin: auto;
+    background-color: #1b59be;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+   }
+
+   .footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+   }
+
+   .direitos{
+    margin-top: 20px;
+   }
+}
+
+@media (min-width:1025px){
+      #btn-abrir,#btn-fechar{
+        display: none;
+    }
+    .fundo_header{
+        padding: 28px 24px;
+    }
+    .logo img{
+        max-width: 250px;
+    }
+    #menu{
+        position: static;
+        width: 100%;
+        height: auto;
+        transform: none;
+        transition: none;
+        padding: 0;
+        
+    }
+
+    #menu ul{
+        display: flex;
+        justify-content: center;
+        margin:0;
+    }
+
+    #menu li{
+        margin: 15px 15px;  
+    }
+    #menu a{
+        font-size: 16px;
+    }
+
+    #menu a:hover{
+        transform: translateY(-5px);
+        color: black;
+    }
+    .conteudo_principal{
+        margin-top: 0;
+    }
+
+    .conteudo{
+        width: 850px;
+        padding: 30px 24px;
+    }
+
+    .conteudo h1{
+        font-size: 32px;
+    }
+    .conteudo p,.noticias p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .conteudo a{
+        font-size: 15px;
+    }
+
+    .categorias h2,.noticias h2{
+        font-size: 28px;
+    }
+
+    .listas-categorias{
+        width: 350px;
+        
+    }
+
+    .listas-categorias a:hover{
+         background-color: #081f42;
+    }
+   
+  .noticias_atuais{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .noticia{
+    margin: 5px;
+  }
+
+
+   .noticia a{
+    margin: auto;
+    background-color: #1b59be;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+   }
+
+   .footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+   }
+
+   .direitos{
+    margin-top: 20px;
+   }
+}

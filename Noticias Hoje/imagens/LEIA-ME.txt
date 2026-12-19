@@ -1,0 +1,21 @@
+PROJETO 01 — BLOG DE NOTÍCIAS
+Pacote de recursos gráficos individuais para usar na pasta imagens/.
+
+Ficheiros:
+- logo-noticias-hoje.png: logótipo com fundo transparente
+- favicon.png: ícone quadrado do site
+- hero-noticias.jpg: imagem principal do cabeçalho/destaque
+- categoria-*.jpg: imagens individuais das categorias
+- noticia-*.jpg: imagens individuais para cartões de notícias
+- footer-bg.jpg: fundo visual para o rodapé
+- redes-sociais.png: ícones sociais com fundo transparente
+- icones-interface.png: referência visual de ícones de interface
+
+Paleta sugerida:
+- Azul principal: #2563EB
+- Azul escuro: #0F172A
+- Fundo claro: #F8FAFC
+- Vermelho de destaque: #EF4444
+- Cinza de texto: #64748B
+
+As imagens de categoria e notícia são ilustrações editoriais criadas para este projeto; os títulos desenhados nelas são decorativos. No site, os títulos reais serão escritos no HTML para acessibilidade e responsividade.

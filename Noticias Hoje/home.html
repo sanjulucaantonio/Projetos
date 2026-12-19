@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo/mobile.css">
+    <link rel="stylesheet" href="estilo/medias.css">
+    <title>Notícias Hoje | Informação que importa</title>
+</head>
+<body>
+    <header>
+        <div class="fundo-header">
+            <button id="btn-abrir">
+                <span class="material-icons" onclick="abrirMenu()">menu</span>
+            </button>
+            <div class="logo">
+                <img src="imagens/logo-noticias-hoje.png" alt="logo-noticias-hoje.png">
+            </div>
+        </div>
+    </header>
+    <nav id="menu">
+        <button id="btn-fechar">
+            <span class="material-icons" onclick="fecharMenu()">close</span>
+        </button>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#categorias">Categorias</a></li>
+            <li><a href="#ultima_noticias">Últimas Notícias</a></li>
+            <li><a href="#sobre_nos">Sobre Nós</a></li>
+        </ul>
+    </nav>
+    <div id="overlay"></div>
+    <main>
+       <section class="conteudo_principal">
+        <div class="conteudo">
+            <span class="destaque">DESTAQUE</span>
+            <h1>As notícias que importam, num só lugar</h1>
+            <P>
+                Acompanha os principais acontecimentos de Angola e do mundo, com informação atualizada.
+            </P>
+            <a href="#">Ler Últimas Notícias</a>
+        </div>
+       </section>
+
+       <section class="categorias">
+        <h2>Explore as nossa categorias</h2>
+        <div class="listas-categorias">
+          <ul>
+            <li><a href="#">Politica</a></li>
+            <li><a href="#">Economia</a></li>
+            <li><a href="#">Cultura</a></li>
+            <li><a href="#">Saúde</a></li>
+            <li><a href="#">Desporto</a></li>
+            <li><a href="#">Tecnologia</a></li>
+          </ul>
+        </div>
+         
+       </section>
+
+       <section class="noticias">
+        <h2>Últimas notícias</h2>
+        <p>Fica a par dos acontecimentos mais recentes.</p>
+        <div class="noticias_atuais">
+
+            <div class="noticia">
+
+               <img src="imagens/noticia-destaque1.webp" alt="noticia-destaque1.webp">
+               <h3>Governo Angolano anuncia aumento tributario </h3>
+               <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, obcaecati deserunt earum doloremque rem nesciunt quas sint! Nemo pariatur neque aperiam similique architecto veniam a?...
+               </p>
+               <a href="#">Ler Notícia</a>
+            </div>
+
+            <div class="noticia">
+                <img src="imagens/noticia-ambiente.webp" alt="noticia-ambiente.webp">
+               <h3> Novas floresta decobertas </h3>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis vero nostrum, tenetur beatae in veniam iusto porro ipsum aut odio quos aperiam id magni accusantium?...
+                </p>
+                <a href="#">Ler Notícia</a>
+            </div>
+
+            <div class="noticia">
+               <img src="imagens/noticia-internacional.webp" alt="noticia-internacional.webp">
+              <h3>Inglaterra anuncia apoio a ucrania</h3>
+               <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil unde architecto enim dolorem. Iste ipsum pariatur veritatis modi animi accusamus dolore nulla aperiam ad quos?..
+               </p>
+               <a href="#">Ler Notícia</a>
+            </div>
+            <div class="noticia">
+              
+               <img src="imagens/categoria-tecnologia.webp" alt="categoria-tecnologia.webp">
+                <h3>IA torna-se motivo de debate </h3>
+               <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellat aliquam voluptates, molestias natus consequatur, consectetur tempora alias sunt impedit facere laudantium, similique aut omnis dolorum?...
+               </p>
+               <a href="#">Ler Notícia</a>
+            </div>
+        </div>
+       </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer_apresntacao">
+                <h1>Notícias Hoje</h1>
+                <p>
+                    Informação que importa
+                </p>
+            </div>
+            <div class="footer-navegacao">
+                <h2>Navegaçao</h2>
+                <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#ultima_noticias">Últimas Notícias</a></li>
+                <li><a href="#sobre_nos">Sobre Nós</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="direitos">
+            &copy;2026 - Notícias Hoje. Todos os direitos reservado.Desenvolvido por <strong><a href="https://github.com/sanjulucaantonio">Sanjuluca António</a> | Web  Development</strong>
+        </p>
+    </footer>
+    <script src="estilo/script.js"></script>
+</body>
+</html>
